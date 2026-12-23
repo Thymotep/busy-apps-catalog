@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Thymotep/busybar-paris-next-transit.git
-    commit_sha: "b9bda09f01af1947b1887c997b3651e15378144e"  # v1.0.0
+    commit_sha: "a4018bbac86ca6b76ac97a7050594e2d23681a67"  # v1.0.0
 category: info-feeds
 short_description: "The next Paris bus, metro or RER you can actually catch, given your walking time to the stop."
 description: |
@@ -16,7 +16,7 @@ description: |
   - **Up to 8 lines:** bus, metro, RER and more, each with its stop, destinations and color.
   - **One or two lines per screen**, with automatic rotation.
   - **Honest times:** scheduled times are marked with "~", and old data is never shown as live.
-  - **Quota-friendly:** active hours and a daily request limit.
+  - **Quota-friendly:** active hours, with a black screen outside them, and a daily request limit.
   - **French or English.**
 
   ## Setup
